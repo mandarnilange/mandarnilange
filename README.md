@@ -50,9 +50,11 @@ About 8 in 10 of my contributions are in private repos. The open-source work bel
 
 ### How I think about it
 
-- **The model proposes, code disposes.** Linters, tests and schemas decide what ships, not the LLM.
-- **Production is the hard part.** A working demo says little about cost, reliability or adoption.
-- **GenAI has to change how work gets done.** Adding a chat window rarely does.
+- **The model proposes, code disposes.** Every feature my agents ship passes six checks: tests, architecture, theme rules, lint, review and docs. All green, or it doesn't merge. [Post](https://www.linkedin.com/posts/mandarnilange_ai-softwaredevelopment-aiagents-share-7480718592238526464-2apH/)
+- **Never delegate the thinking.** Own the what and the why. Review the how, then hand it over with guardrails. [Post](https://www.linkedin.com/posts/mandarnilange_ai-artificialintelligence-justsaying-share-7517855208606007296-gc-S/)
+- **A chatbot is not a GenAI implementation.** Start with the value to the user. Often a good screen beats a chat window. [Post](https://www.linkedin.com/posts/mandarnilange_generativeai-productmanagement-uxdesign-share-7510618762325155841-mvTB/)
+- **AI on a broken process just builds technical debt faster.** I've seen teams add AI tools and end up with fewer releases, more bugs and higher costs. Fix the engineering system, guardrails and ROI metrics first. [Post](https://www.linkedin.com/feed/update/urn:li:activity:7519446188870430720)
+- **The demo is the cheap part.** Cost, failure modes and adoption decide whether it survives production.
 
 I write about AI agents, product strategy and engineering practice on [LinkedIn](https://www.linkedin.com/in/mandarnilange/).
 
