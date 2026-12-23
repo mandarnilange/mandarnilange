@@ -2,7 +2,7 @@
 
 **I set technical strategy, lead engineering teams, and still ship the code.**
 
-Founder · Chief Architect, Generative AI · Former CTO / Head of Technology · Pune, India
+Founder and GenAI architect. Product and technology leader. Hands-on, from strategy to shipped code.
 
 [LinkedIn](https://www.linkedin.com/in/mandarnilange/) · [Book a 1:1](https://topmate.io/mandarnilange)
 
